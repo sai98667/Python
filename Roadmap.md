@@ -1,0 +1,20 @@
+- Features and History
+- Input and Output
+- Variables and Datatypes
+- Operators
+- Conditional Statements
+- Random Module
+- Lists
+- Strings
+- Tuples
+- Sets
+- Loops and Jump Statements
+- Functions
+- Dictionaries
+- File Handling
+- Modules and Packages
+- Classes and Objects
+- Inheritance
+- Abstraction and Encapsulation
+- Polymorphism
+
